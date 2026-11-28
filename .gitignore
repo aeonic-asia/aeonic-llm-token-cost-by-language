@@ -165,6 +165,7 @@ cython_debug/
 
 # IDE / editor cruft
 .idea/
+*.iml
 
 # Third-party reference paper kept local-only (redistribution not clearly licensed);
 # cite by arXiv:2305.15425 instead of committing the PDF to this public repo.
